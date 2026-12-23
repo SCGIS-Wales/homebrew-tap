@@ -1,13 +1,13 @@
 class Dcert < Formula
   desc "Decode, validate and convert X.509 certificates and diagnose TLS endpoints"
   homepage "https://github.com/SCGIS-Wales/dcert"
-  version "4.0.20"
+  version "4.0.21"
   license "MIT"
 
   on_macos do
     on_intel do
-      url "https://github.com/SCGIS-Wales/dcert/releases/download/v4.0.20/dcert-x86_64-apple-darwin.tar.gz"
-      sha256 "ec1cf604b43b669f8cb7b7debdbf296255f364f6e002b92806fb302cf984b689"
+      url "https://github.com/SCGIS-Wales/dcert/releases/download/v4.0.21/dcert-x86_64-apple-darwin.tar.gz"
+      sha256 "ea73ec6f154018a0805defc5f65faa62491b031771145e7cd4f26a6b64005028"
 
       def install
         bin.install "dcert"
@@ -16,8 +16,8 @@ class Dcert < Formula
     end
 
     on_arm do
-      url "https://github.com/SCGIS-Wales/dcert/releases/download/v4.0.20/dcert-aarch64-apple-darwin.tar.gz"
-      sha256 "8fede28ed1920fa8a91f5d49e690dcf149a0894b10bfe17f11c095d4b03256a4"
+      url "https://github.com/SCGIS-Wales/dcert/releases/download/v4.0.21/dcert-aarch64-apple-darwin.tar.gz"
+      sha256 "78c346401de2bbd41e7b7d4f4adeb9ef41b952a892aa77d77c619d886aa434c8"
 
       def install
         bin.install "dcert"
@@ -28,8 +28,8 @@ class Dcert < Formula
 
   on_linux do
     on_intel do
-      url "https://github.com/SCGIS-Wales/dcert/releases/download/v4.0.20/dcert-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "64b27890f129999be5732ee62f7624ea7a1d9c78c740e238bc0b823dfa0d825f"
+      url "https://github.com/SCGIS-Wales/dcert/releases/download/v4.0.21/dcert-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "e2050899725c6b5b234b53294bfb757d5dec6f9ec7981fbca4d0fd1c8785ef61"
 
       def install
         bin.install "dcert"
